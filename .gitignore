@@ -1,0 +1,20 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local deployment and package tooling artifacts
+.vercel/
+node_modules/
+coverage/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*.log
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
